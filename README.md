@@ -1,4 +1,4 @@
-## 🛠️ Mi stack
+##  Mi stack
 
 **Backend**  
 [![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white)](https://dev.java/)
