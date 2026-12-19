@@ -1,35 +1,24 @@
-<h1 align="center">Hola, soy Christopher Bojorquez Quevedo</h1>
+## 🛠️ Mi stack
 
-<p align="center"><strong>Desarrollador de software junior · Backend, APIs REST y bases de datos</strong></p>
+**Backend**  
+[![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white)](https://dev.java/)
+[![Spring Boot](https://img.shields.io/badge/Spring_Boot-3B7427?style=flat-square&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-00796B?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![Flask](https://img.shields.io/badge/Flask-3B434A?style=flat-square&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/christopher-bojorquez-quevedo-28858b413/">LinkedIn</a>
-  ·
-  <a href="https://github.com/ChristopherQB?tab=repositories">Repositorios</a>
-</p>
+**Bases de datos**  
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-3B7427?style=flat-square&logo=spring&logoColor=white)](https://spring.io/projects/spring-data-jpa)
+[![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-A52B29?style=flat-square&logo=sqlalchemy&logoColor=white)](https://www.sqlalchemy.org/)
 
-Soy egresado de Ingeniería en Sistemas Computacionales, con título pendiente, en Campeche, México. Desarrollo aplicaciones web y APIs con Java, Python y PostgreSQL. Actualmente trabajo en NEXBOOK Dental, un proyecto personal de gestión para consultorios.
+**Frontend**  
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Next.js](https://img.shields.io/badge/Next.js-252525?style=flat-square&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
 
-## Proyectos destacados
-
-### [CobaSecurity](https://github.com/ChristopherQB/CobaSecurity) · Asistencia escolar
-
-Sistema para el COBACAM, Plantel 10 Chicbul. Registra entradas y salidas con lector biométrico o captura manual, genera reportes y pone en cola los avisos a las familias.
-
-**Tecnologías del proyecto** · Java, Spring Boot, Python, Flask, Next.js, TypeScript y PostgreSQL.
-
-[Arquitectura y código](https://github.com/ChristopherQB/CobaSecurity#arquitectura) · [Variante para operar sin internet](https://github.com/ChristopherQB/CobaSecurity-Offline)
-
-### [AutoGestor](https://github.com/ChristopherQB/Autogestor) · Inventario vehicular
-
-Aplicación para consultar vehículos con filtros y fotografías, actualizar el inventario y administrar cuentas por rol. Incluye documentación de la API y pruebas automatizadas.
-
-**Tecnologías del proyecto** · Python, FastAPI, SQLAlchemy, PostgreSQL, Docker y Pytest.
-
-[Capturas y código](https://github.com/ChristopherQB/Autogestor#capturas) · [Swagger en Render](https://autogestor-lkvy.onrender.com/docs)
-
-### NEXBOOK Dental · Gestión de consultorios dentales
-
-Proyecto personal en desarrollo. La primera versión permite registrar y buscar pacientes, crear cuentas de recepción y mantener separados los datos de cada consultorio. La demo local usa datos ficticios.
-
-**Tecnologías del proyecto** · Java 21, Spring Boot, Spring Security, PostgreSQL, Flyway y Docker Compose.
+**Herramientas y pruebas**  
+[![Git](https://img.shields.io/badge/Git-C53B24?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/)
+[![Docker](https://img.shields.io/badge/Docker-1874C4?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
+[![Swagger](https://img.shields.io/badge/Swagger%20%2F%20OpenAPI-446B10?style=flat-square&logo=swagger&logoColor=white)](https://swagger.io/)
+[![JUnit](https://img.shields.io/badge/JUnit-278068?style=flat-square&logo=junit5&logoColor=white)](https://junit.org/)
+[![Pytest](https://img.shields.io/badge/Pytest-256884?style=flat-square&logo=pytest&logoColor=white)](https://docs.pytest.org/)
